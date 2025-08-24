@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pomodoro Timer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>🍅 Pomodoro Timer</h1>
+
+        <div class="timer-display">
+            <div class="time" id="timeDisplay">25:00</div>
+            <div class="session-type" id="sessionType">Work Session</div>
+        </div>
+
+        <div class="controls">
+            <button id="startBtn" class="btn primary">Start</button>
+            <button id="pauseBtn" class="btn secondary">Pause</button>
+            <button id="resetBtn" class="btn secondary">Reset</button>
+        </div>
+
+        <div class="stats">
+            <div class="stat">
+                <span class="stat-label">Completed Pomodoros:</span>
+                <span class="stat-value" id="completedCount">0</span>
+            </div>
+            <div class="stat">
+                <span class="stat-label">Current Cycle:</span>
+                <span class="stat-value" id="currentCycle">1/4</span>
+            </div>
+        </div>
+
+        <div class="tasks-section">
+            <h3>Tasks</h3>
+            <div class="task-input">
+                <input type="text" id="taskInput" placeholder="Add a new task..." maxlength="100">
+                <button id="addTaskBtn" class="btn task-btn">+</button>
+            </div>
+            <div class="tasks-list" id="tasksList">
+                <!-- Tasks will be added here dynamically -->
+            </div>
+        </div>
+
+        <div class="settings">
+            <h3>Settings</h3>
+            <div class="setting-group">
+                <label for="workDuration">Work Duration (minutes):</label>
+                <input type="number" id="workDuration" value="25" min="1" max="60">
+            </div>
+            <div class="setting-group">
+                <label for="shortBreak">Short Break (minutes):</label>
+                <input type="number" id="shortBreak" value="5" min="1" max="30">
+            </div>
+            <div class="setting-group">
+                <label for="longBreak">Long Break (minutes):</label>
+                <input type="number" id="longBreak" value="15" min="1" max="60">
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
